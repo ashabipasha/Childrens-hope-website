@@ -772,3 +772,11 @@ body.subpage{padding-top:92px}
 
 
 .story-photo{width:100%;height:210px;object-fit:cover;border-radius:10px;margin-bottom:12px}
+
+/* mobile nav fix */
+@media (max-width:991.98px){
+  .navbar-collapse{display:block !important}
+  .navbar-nav{flex-direction:row;flex-wrap:wrap;gap:4px 14px;justify-content:center;padding:6px 0}
+  .navbar-toggler{display:none !important}
+  .carousel-item img{height:260px}
+}
