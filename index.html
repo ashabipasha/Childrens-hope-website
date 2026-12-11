@@ -1,179 +1,518 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Children's Hope | Home</title>
-    <!-- bootstrap cdn link -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <!-- bootstrap icon cdn link -->
-     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-        <!-- nav section start -->
-            <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="index.html">
-                <img src="images/logo.png" alt="Children's Hope logo" width="50px" height="50px">
-                <span class="brand-name">Children's <span>Hope</span></span>
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-            <ul class="navbar-nav ">
-                <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="portfolio.html">Portfolio</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="contact.html">Contact</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="blog.html" >Blog</a>
-                </li>
-            </ul>
-            </div>
-        </div>
-        </nav>
-    <!-- nav section end -->
-    <!-- banner section start -->
-     <section>
-       <div id="carouselExampleDark" class="carousel carousel-dark slide">
-  <div class="carousel-indicators">
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2" aria-label="Slide 3"></button>
-    <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="3" aria-label="Slide 4"></button>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Children's Hope supports education, healthcare, disability inclusion and community development in Dhaka, Bangladesh." />
+<link rel="icon" href="data:," />
+<title>Children's Hope | Home</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <div class="container navbar-inner">
+    <a class="navbar-brand" href="index.html">
+      <img class="brand-logo" src="images/logo.png" alt="Children's Hope logo" />
+      Children's&nbsp;<span>Hope</span>
+    </a>
+    <button class="navbar-toggler" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-menu" id="mainNav">
+      <li><a class="nav-link" href="index.html">HOME</a></li>
+      <li><a class="nav-link" href="#about">ABOUT US</a></li>
+      <li><a class="nav-link" href="portfolio.html">PORTFOLIO</a></li>
+      <li><a class="nav-link" href="blog.html">BLOG</a></li>
+      <li><a class="nav-link" href="contact.html">CONTACT</a></li>
+      <li><a class="donate-btn" href="https://www.childrens-hope.org/" target="_blank" rel="noopener">SUPPORT US <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1" aria-hidden="true"><use href="#i-heart"/></svg></a></li>
+    </ul>
   </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active" data-bs-interval="10000">
-      <img src="images/banner1.jpg" class="d-block w-100" alt="Silver Jubilee celebration dance">
-      <div class="carousel-caption d-none d-md-block">
-        <h1>No Child Left Behind</h1>
-        <p>We work to break the cycle of poverty for children in Dhaka's slums.</p>
-      </div>
+</header>
+
+<!-- ================= HERO SLIDER — class-taught layout ================= -->
+<section class="hero" id="home" aria-label="Children's Hope photo slideshow">
+  <div class="slider-track" id="heroSlider">
+    <div class="slide active">
+      <img src="images/pic2.jpg" alt="Schoolgirls in blue uniforms walking happily down a street in Dhaka" />
     </div>
-    <div class="carousel-item" data-bs-interval="2000">
-      <img src="images/banner2.jpg" class="d-block w-100" alt="Schoolgirls in the classroom">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Education for Every Child</h5>
-        <p>Sponsoring children's education from elementary school through college and university.</p>
-      </div>
+    <div class="slide">
+      <img src="images/banner3.jpg" alt="Schoolgirls laughing together in a school corridor" loading="lazy" />
     </div>
-    <div class="carousel-item">
-      <img src="images/banner3.jpg" class="d-block w-100" alt="Schoolgirls talking in the corridor">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>A Chance of a Better Life</h5>
-        <p>For themselves, their families, and their community.</p>
-      </div>
+    <div class="slide">
+      <img src="images/banner4.jpg" alt="A schoolboy writing at his desk by the classroom window" loading="lazy" />
     </div>
-    <div class="carousel-item">
-      <img src="images/banner4.jpg" class="d-block w-100" alt="A student writing in class">
-      <div class="carousel-caption d-none d-md-block">
-        <h5>Learning Every Day</h5>
-        <p>Coaching and guidance so every sponsored student can succeed.</p>
+    <div class="slide" data-pos="top">
+      <img src="images/banner1.jpg" alt="Dance performance with Bangladesh flags at the Children's Hope Silver Jubilee celebration" loading="lazy" />
+    </div>
+  </div>
+  <button type="button" class="slider-btn slider-prev" id="sliderPrev" aria-label="Previous photo"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+  <button type="button" class="slider-btn slider-next" id="sliderNext" aria-label="Next photo"><svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+  <div class="slider-dots" id="sliderDots" role="tablist" aria-label="Choose slideshow photo">
+    <button type="button" class="slider-dot active" data-slide="0" aria-label="Photo 1: Schoolgirls walking to school"></button>
+    <button type="button" class="slider-dot" data-slide="1" aria-label="Photo 2: Schoolgirls in the corridor"></button>
+    <button type="button" class="slider-dot" data-slide="2" aria-label="Photo 3: Schoolboy writing"></button>
+    <button type="button" class="slider-dot" data-slide="3" aria-label="Photo 4: Silver Jubilee celebration"></button>
+  </div>
+</section>
+
+<!-- ================= HEADLINE BAND — plain background, below slider ================= -->
+<section class="headline-band" aria-label="Children's Hope headline">
+  <div class="container">
+    <div class="headline-inner">
+      <span class="hero-label">CHILDREN'S HOPE • ESTABLISHED 2000</span>
+      <h1>No Child<br /><span>Left Behind.</span></h1>
+      <p>Every child deserves the opportunity to learn, grow and build a brighter future.</p>
+      <div class="hero-buttons">
+        <a href="#about" class="primary-btn">Discover Our Mission</a>
+        <a href="#programmes" class="outline-btn">Our Programmes</a>
       </div>
     </div>
   </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span>
-  </button>
-</div>
-     </section>
-      <!-- banner section end -->
-      <!-- service section start -->
-       <section class="mt-3">
-        <div class="container border-primary mx-auto w-75">
-         <div class="row">
-           <div class="col-12 col-md-4 text-center p-3">
-              <i class="bi bi-book fs-1"></i>
-              <h3>
-                EQUALITY
-              </h3>
-              <p>Every child deserves equal access to education and opportunities for a brighter future. Children's Hope supports children from Dhaka's slum communities so that poverty does not decide who gets to learn, grow and succeed.</p>
-              <a href="#about">More in About Us</a>
-           </div>
-           <div class="col-12 col-md-4 text-center p-3">
-            <i class="bi bi-lightbulb fs-1"></i>
-              <h3>
-                EMPOWERMENT
-              </h3>
-              <p>Education empowers children and families to build stronger and more independent lives. With sponsorship, coaching and guidance, students gain the confidence to complete their studies and support their families.</p>
-              <a href="#about">More in About Us</a>
-           </div>
-          <div class="col-12 col-md-4 text-center p-3">
-            <i class="bi bi-people fs-1"></i>
-              <h3>
-                INCLUSIVITY
-              </h3>
-              <p>Supporting people with disabilities and creating more inclusive communities. Through the Disability Support Centre, children receive care, therapy and the chance to take part in community life.</p>
-              <a href="#about">More in About Us</a>
-           </div>
-         </div>
+</section>
+
+<!-- ================= PROGRAMME STRIP — directly below slider, as taught ================= -->
+<section class="programme-strip" aria-label="Our programmes at a glance">
+  <div class="container">
+    <div class="programme-strip-grid">
+      <a class="strip-box" href="#prog-healthcare" aria-label="Healthcare programme — learn more">
+        <div class="strip-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-activity"/></svg></div>
+        <h3>HEALTHCARE</h3>
+        <p>Providing free healthcare facilities for sponsored children and their families. Children can see a doctor for a consultation and collect prescribed medicine at the pharmacy, so illness does not have to interrupt their schooling.</p>
+        <span class="strip-more">Learn more <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="strip-box" href="#prog-education" aria-label="Education programme — learn more">
+        <div class="strip-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-book"/></svg></div>
+        <h3>EDUCATION</h3>
+        <p>Sponsoring children's education from elementary school through college and university. Sponsorship stays with a child for their whole school journey, and 131 sponsored students have graduated from university — each the first in their family to earn a degree.</p>
+        <span class="strip-more">Learn more <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="strip-box" href="#prog-community" aria-label="Community Development programme — learn more">
+        <div class="strip-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-users"/></svg></div>
+        <h3>COMMUNITY DEVELOPMENT</h3>
+        <p>Supporting families through sustainable livelihood projects and microcredit. Parents build a steadier income of their own through projects such as a tea stall and an electric sewing machine business.</p>
+        <span class="strip-more">Learn more <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="strip-box" href="#prog-disability" aria-label="Disability Support programme — learn more">
+        <div class="strip-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-access"/></svg></div>
+        <h3>DISABILITY SUPPORT</h3>
+        <p>Promoting disability care, inclusion and community participation for every child. At the Disability Support Centre, children receive physical assessments in partnership with CRP, physiotherapy support and respite care for their families.</p>
+        <span class="strip-more">Learn more <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+      <a class="strip-box" href="#prog-support" aria-label="Support Services programme — learn more">
+        <div class="strip-icon"><svg class="icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-heart"/></svg></div>
+        <h3>SUPPORT SERVICES</h3>
+        <p>Providing home support, coaching and guidance to sponsored students. Our workers visit students at home, talk with them and their families, and help with studying at home, so no child has to manage school alone.</p>
+        <span class="strip-more">Learn more <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURES / CORE VALUES ================= -->
+<section class="values section-space">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-label">OUR COMMITMENT</span>
+      <h2>Our Core Values</h2>
+      <p>Building opportunities through equality, empowerment and inclusion.</p>
+    </div>
+    <div class="grid grid-3 values-grid">
+      <div class="reveal">
+        <a class="value-card" href="#about" aria-label="Equality — read more in About Us">
+          <div class="value-icon"><svg class="icon" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-book"/></svg></div>
+          <h4>Equality</h4>
+          <p>Every child deserves equal access to education and opportunities for a brighter future. We believe education is a fundamental human right, so our support reaches children in Dhaka's slum communities together with their families — whoever they are and wherever they start.</p>
+          <span class="value-more">More in About Us <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+      <div class="reveal">
+        <a class="value-card" href="#about" aria-label="Empowerment — read more in About Us">
+          <div class="value-icon"><svg class="icon" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-bulb"/></svg></div>
+          <h4>Empowerment</h4>
+          <p>Education empowers children and families to build stronger and more independent lives. Through long-term sponsorship, coaching and guidance, and livelihood projects with microcredit, families gain the skills and income to support their children's education themselves.</p>
+          <span class="value-more">More in About Us <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+      <div class="reveal">
+        <a class="value-card" href="#about" aria-label="Inclusivity — read more in About Us">
+          <div class="value-icon"><svg class="icon" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-users"/></svg></div>
+          <h4>Inclusivity</h4>
+          <p>Supporting people with disabilities and creating more inclusive communities. Through the Disability Support Centre, physical assessments in partnership with CRP and respite care, children with disabilities are welcomed into family, school and community life.</p>
+          <span class="value-more">More in About Us <svg class="icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PRIMARY CONTENT / ABOUT + IMPACT ================= -->
+<section class="intro section-space" id="about">
+  <div class="container">
+    <div class="section-title reveal">
+      <span class="section-label">WHO WE ARE</span>
+      <h2>Creating a Brighter Future for Every Child</h2>
+    </div>
+    <div class="about-text reveal">
+      <p>Children's Hope was established in 2000 with a commitment to transforming the lives of children in Dhaka's slum communities.</p>
+      <p>We believe that education is a fundamental human right. By supporting children, their families and their communities, we aim to break the cycle of generational poverty.</p>
+      <details class="more-details">
+        <summary class="text-link more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Learn More About Us</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+        <div class="more-content about-more">
+          <p>Our work is guided by three core values — equality, empowerment and inclusivity — and reaches children through five programmes: education, healthcare, disability support, community development and support services.</p>
+          <p>So far, 131 sponsored students have graduated from university, and every one of them was the first in their family to complete a Bachelor's degree. By supporting children together with their families and communities, we help each child stay in school and build a brighter future.</p>
         </div>
-       </section>
-         <!-- service section end -->
-      <!-- about section start -->
-       <section class="mt-5" id="about">
-        <div class="container mx-auto w-75">
-          <h2 class="text-center">About Us</h2>
-          <p class="text-center">Established in 2000, Children's Hope works with children and families in Dhaka's slum communities through education, healthcare, disability inclusion and community development. As of 2023, 131 sponsored students have graduated from university — many of them the first in their family to do so.</p>
-        </div>
-       </section>
-      <!-- about section end -->
-      <!-- programme section start -->
-       <section class="mt-5" id="programmes">
-        <div class="container mx-auto w-75">
-          <h2 class="text-center mb-4">Our Programmes</h2>
-          <div class="row">
-            <div class="col-md-4 text-center p-3">
-              <i class="bi bi-heart-pulse fs-1"></i>
-              <h3>HEALTHCARE</h3>
-              <p>Providing free healthcare facilities for sponsored children and their families, including doctor consultations and pharmacy support for medicine.</p>
-            </div>
-            <div class="col-md-4 text-center p-3">
-              <i class="bi bi-mortarboard fs-1"></i>
-              <h3>EDUCATION</h3>
-              <p>Sponsoring children's education from elementary school through college and university. 131 sponsored students have already graduated from university.</p>
-            </div>
-            <div class="col-md-4 text-center p-3">
-              <i class="bi bi-shop fs-1"></i>
-              <h3>COMMUNITY DEVELOPMENT</h3>
-              <p>Supporting families through sustainable livelihood projects and microcredit, such as a tea stall business and an electric sewing machine business.</p>
-            </div>
-            <div class="col-md-6 text-center p-3">
-              <i class="bi bi-universal-access fs-1"></i>
-              <h3>DISABILITY SUPPORT</h3>
-              <p>Promoting disability care, inclusion and community participation for every child, with physical assessments in partnership with CRP and respite care for families.</p>
-            </div>
-            <div class="col-md-6 text-center p-3">
-              <i class="bi bi-house-heart fs-1"></i>
-              <h3>SUPPORT SERVICES</h3>
-              <p>Providing home support, coaching and guidance to sponsored students through regular home visits, so no child is left behind.</p>
-            </div>
+      </details>
+    </div>
+    <img class="about-image reveal" src="images/pic6.jpg" alt="A Children's Hope worker talking with a young woman during a home support visit" loading="lazy" />
+
+    <div class="impact reveal">
+      <span class="section-label">OUR EDUCATION IMPACT</span>
+      <h2>Opening Doors to Higher Education</h2>
+      <div class="impact-number">131</div>
+      <h4>Sponsored Students Graduated from University</h4>
+      <p>Every graduate was the first in their family to successfully complete a Bachelor's degree, according to Children's Hope's published education information (as of 2023).</p>
+      <a href="#programmes" class="impact-link">Explore Education Programme</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SECONDARY CONTENT / PROGRAMMES + STORIES ================= -->
+<section class="programmes section-space" id="programmes">
+  <div class="container">
+    <div class="section-title">
+      <span class="section-label">WHAT WE DO</span>
+      <h2>Our Programmes</h2>
+      <p>Education is just the start.</p>
+    </div>
+    <div class="grid grid-programmes">
+      <div class="reveal">
+        <div class="programme-card" id="prog-education">
+          <div class="programme-media"><img src="images/banner2.jpg" alt="Smiling schoolgirls in uniform in a classroom with a solar-system mural" loading="lazy" /></div>
+          <div class="programme-info">
+            <span>01</span>
+            <h4>Education</h4>
+            <p>Sponsoring children's education from elementary school through college and university.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Explore Programme</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>Sponsorship can stay with a child for their whole school journey, from elementary school through college and university. So far, 131 sponsored students have graduated from university — every one the first in their family to complete a Bachelor's degree.</p>
+              </div>
+            </details>
           </div>
         </div>
-       </section>
-      <!-- programme section end -->
-      <!-- footer section start -->
-       <footer class="mt-5 py-4 bg-body-tertiary border-top">
-        <div class="container mx-auto w-75 text-center">
-          <img src="images/logo.png" alt="Children's Hope logo" width="60px" height="60px">
-          <p class="mb-1"><strong>Children's Hope</strong> — No Child Left Behind</p>
-          <p class="mb-1">110–112 Parkway, Camden, London NW1 7AN</p>
-          <p class="mb-0"><a href="mailto:contact@childrens-hope.org">contact@childrens-hope.org</a> · <a href="https://www.childrens-hope.org/" target="_blank" rel="noopener">childrens-hope.org</a></p>
+      </div>
+      <div class="reveal">
+        <div class="programme-card" id="prog-healthcare">
+          <div class="programme-media"><img src="images/pic8.jpg" alt="A doctor consulting a young boy with his mother" loading="lazy" /></div>
+          <div class="programme-info">
+            <span>02</span>
+            <h4>Healthcare</h4>
+            <p>Providing free healthcare facilities for sponsored children and their families.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Explore Programme</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>Healthcare support covers the whole family, not only the sponsored child — from seeing a doctor for a consultation to collecting prescribed medicine at the pharmacy, so health problems do not have to interrupt a child's schooling.</p>
+              </div>
+            </details>
+          </div>
         </div>
-       </footer>
-      <!-- footer section end -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-  </body>
+      </div>
+      <div class="reveal">
+        <div class="programme-card" id="prog-disability">
+          <div class="programme-media"><img src="images/pic9.jpg" alt="A boy using a walking frame with a physiotherapist's support" loading="lazy" /></div>
+          <div class="programme-info">
+            <span>03</span>
+            <h4>Disability Support</h4>
+            <p>Promoting disability care, inclusion and community participation.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Explore Programme</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>At the Disability Support Centre, children receive physical assessments in partnership with CRP, along with hands-on support such as physiotherapy practice with a walking frame — helping them take part in family and community life.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="programme-card" id="prog-community">
+          <div class="programme-media"><img src="images/pic10.jpg" alt="A woman selling fruit from a cart, supported through a Children's Hope livelihood project" loading="lazy" /></div>
+          <div class="programme-info">
+            <span>04</span>
+            <h4>Community Development</h4>
+            <p>Supporting families through sustainable livelihood projects and microcredit.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Explore Programme</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>Livelihood projects help parents earn a steadier income of their own — like Md. Anwar's tea stall and Mst. Aklima's electric sewing machine business, both supported by Children's Hope and shown in our gallery below.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="programme-card" id="prog-support">
+          <div class="programme-media"><img src="images/pic11.jpg" alt="Young women learning computer skills in a Children's Hope training class" loading="lazy" /></div>
+          <div class="programme-info">
+            <span>05</span>
+            <h4>Support Services</h4>
+            <p>Providing home support, coaching and guidance to sponsored students.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Explore Programme</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>Our workers visit students at home to talk with them and their families, and students get coaching and guidance with their studies — including support for studying at home — so no child has to manage school alone.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stories of Hope -->
+    <div class="stories-block" id="stories">
+      <div class="section-title">
+        <span class="section-label">REAL STORIES</span>
+        <h2>Stories of Hope</h2>
+        <p>Discover the experiences of the communities we support.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="reveal">
+          <div class="story-card">
+            <h4>Mamun Hossen</h4>
+            <p>Supported through high school and college, Mamun is studying Management at Dhaka College.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Read More</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>Mamun's sponsorship stayed with him through high school and into college — the same long-term support our education programme offers, following sponsored children from elementary school through college and university.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="story-card">
+            <h4>Rehana Parvin</h4>
+            <p>A scholarship recipient since age 12, Rehana is pursuing a Master's in English Literature.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Read More</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>Sponsored since she was 12, Rehana completed her degree and is now studying for a Master's — one of the journeys behind our 131 university graduates, each the first in their family to earn a Bachelor's degree.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+        <div class="reveal">
+          <div class="story-card">
+            <h4>Sanjita and Her Mother</h4>
+            <p>Disability support has helped Sanjita access respite care and her mother continue working.</p>
+            <details class="more-details">
+              <summary class="more-toggle" aria-expanded="false"><span class="more-label more-label-closed">Read More</span><span class="more-label more-label-open">Read Less</span> <svg class="icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><use href="#i-arrow"/></svg></summary>
+              <div class="more-content">
+                <p>Through our disability support, Sanjita can access respite care while her mother keeps working — practical help that supports the whole family and helps children with disabilities take part in community life.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GALLERY ================= -->
+<section class="cta section-space">
+  <div class="container">
+    <span class="section-label">BE PART OF THE CHANGE</span>
+    <h2>Every Child Deserves Hope.</h2>
+    <p>Together, we can help children and families build a brighter future.</p>
+    <a href="https://www.childrens-hope.org/" target="_blank" rel="noopener" class="primary-btn">Support Children's Hope</a>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand-cell">
+        <a href="index.html" class="footer-brand" aria-label="Children's Hope — back to top">
+          <span class="footer-logo-box"><img src="images/pic24.jpg" alt="Children's Hope logo" /></span>
+        </a>
+        <p>No child left behind. Working towards a brighter future for children, families and communities.</p>
+      </div>
+      <div class="footer-links">
+        <h5>QUICK LINKS</h5>
+        <a href="index.html">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#programmes">Programmes</a>
+        <a href="portfolio.html">Portfolio</a>
+      </div>
+      <div class="footer-links">
+        <h5>OUR WORK</h5>
+        <a href="https://www.childrens-hope.org/education" target="_blank" rel="noopener">Education</a>
+        <a href="https://www.childrens-hope.org/healthcare" target="_blank" rel="noopener">Healthcare</a>
+        <a href="https://www.childrens-hope.org/community" target="_blank" rel="noopener">Community</a>
+      </div>
+      <div class="footer-links">
+        <h5>OFFICIAL WEBSITE</h5>
+        <a href="https://www.childrens-hope.org/" target="_blank" rel="noopener">childrens-hope.org</a>
+        <a href="mailto:contact@childrens-hope.org">Email Us</a>
+      </div>
+    </div>
+    <hr />
+    <div class="copyright">© <span id="year"></span> Children's Hope. All Rights Reserved.</div>
+  </div>
+</footer>
+<script>
+  // Current year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Hero slider — auto-slides, with arrows and dots (class-taught layout)
+  (function () {
+    var slides = Array.prototype.slice.call(document.querySelectorAll('#heroSlider .slide'));
+    var dots = Array.prototype.slice.call(document.querySelectorAll('#sliderDots .slider-dot'));
+    var prevBtn = document.getElementById('sliderPrev');
+    var nextBtn = document.getElementById('sliderNext');
+    var heroEl = document.querySelector('.hero');
+    if (!slides.length) { return; }
+    var current = 0;
+    var timer = null;
+    var DELAY = 4500;
+    function goTo(index) {
+      current = (index + slides.length) % slides.length;
+      slides.forEach(function (s, i) { s.classList.toggle('active', i === current); });
+      dots.forEach(function (d, i) { d.classList.toggle('active', i === current); });
+    }
+    function startAuto() {
+      if (reduceMotion) { return; }
+      stopAuto();
+      timer = setInterval(function () { goTo(current + 1); }, DELAY);
+    }
+    function stopAuto() { if (timer) { clearInterval(timer); timer = null; } }
+    function restart() { stopAuto(); startAuto(); }
+    if (prevBtn) { prevBtn.addEventListener('click', function () { goTo(current - 1); restart(); }); }
+    if (nextBtn) { nextBtn.addEventListener('click', function () { goTo(current + 1); restart(); }); }
+    dots.forEach(function (dot) {
+      dot.addEventListener('click', function () {
+        goTo(parseInt(dot.getAttribute('data-slide'), 10) || 0);
+        restart();
+      });
+    });
+    if (heroEl) {
+      heroEl.addEventListener('mouseenter', stopAuto);
+      heroEl.addEventListener('mouseleave', startAuto);
+      heroEl.addEventListener('focusin', stopAuto);
+      heroEl.addEventListener('focusout', startAuto);
+    }
+    document.addEventListener('visibilitychange', function () {
+      if (document.hidden) { stopAuto(); } else { startAuto(); }
+    });
+    startAuto();
+  })();
+
+  // Mobile navigation toggle
+  var navToggle = document.getElementById('navToggle');
+  var navMenu = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navMenu.querySelectorAll('a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Reveal on scroll — with a safety fallback so content is never left hidden
+  var revealEls = document.querySelectorAll('.reveal');
+  function showAllReveal() {
+    revealEls.forEach(function (el) { el.classList.add('show'); });
+  }
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    showAllReveal();
+  } else {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(function (el) { observer.observe(el); });
+    setTimeout(showAllReveal, 1200);
+  }
+
+  // Back to top
+  var backToTop = document.getElementById('backToTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 400) { backToTop.classList.add('show'); }
+    else { backToTop.classList.remove('show'); }
+  }, { passive: true });
+  backToTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+  });
+
+  // Read more / explore sections are native <details> elements, so they
+  // expand in place with or without JavaScript; just keep aria in sync.
+  document.querySelectorAll('.more-details').forEach(function (details) {
+    var summary = details.querySelector('summary');
+    if (!summary) { return; }
+    function syncAria() { summary.setAttribute('aria-expanded', details.open ? 'true' : 'false'); }
+    details.addEventListener('toggle', syncAria);
+    syncAria();
+  });
+
+  // Contact form (no backend — shows a thank-you message)
+  document.getElementById('contactForm').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var status = document.getElementById('formStatus');
+    status.textContent = 'Thank you' + (name ? ', ' + name : '') + '! Your message has been received — we will get back to you soon.';
+    this.reset();
+  });
+
+  // Gallery lightbox
+  var galleryItems = Array.prototype.slice.call(document.querySelectorAll('.gallery-item'));
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightboxImg');
+  var lightboxCaption = document.getElementById('lightboxCaption');
+  var currentPhoto = 0;
+
+  function showPhoto(index) {
+    currentPhoto = (index + galleryItems.length) % galleryItems.length;
+    var img = galleryItems[currentPhoto].querySelector('img');
+    var caption = galleryItems[currentPhoto].querySelector('.gallery-caption');
+    lightboxImg.src = img.getAttribute('src');
+    lightboxImg.alt = img.getAttribute('alt');
+    lightboxCaption.textContent = caption ? caption.textContent : '';
+  }
+  function openLightbox(index) {
+    showPhoto(index);
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('lightboxClose').focus();
+  }
+  function closeLightbox() {
+    lightbox.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  galleryItems.forEach(function (item, index) {
+    item.addEventListener('click', function () { openLightbox(index); });
+  });
+  document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+  document.getElementById('lightboxPrev').addEventListener('click', function () { showPhoto(currentPhoto - 1); });
+  document.getElementById('lightboxNext').addEventListener('click', function () { showPhoto(currentPhoto + 1); });
+  lightbox.addEventListener('click', function (e) { if (e.target === lightbox) { closeLightbox(); } });
+  document.addEventListener('keydown', function (e) {
+    if (!lightbox.classList.contains('open')) { return; }
+    if (e.key === 'Escape') { closeLightbox(); }
+    if (e.key === 'ArrowLeft') { showPhoto(currentPhoto - 1); }
+    if (e.key === 'ArrowRight') { showPhoto(currentPhoto + 1); }
+  });
+</script>
+</body>
 </html>
